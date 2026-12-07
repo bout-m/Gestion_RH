@@ -1,0 +1,17 @@
+vendor/
+node_modules/
+.env
+*.env
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+Gestion-RH-backend-main/vendor/
+Gestion-RH-backend-main/node_modules/
+Gestion-RH-backend-main/.env
+Gestion-RH-backend-main/public/build/
+Gestion-RH-backend-main/public/hot
+Gestion-RH-backend-main/public/storage
+Gestion-RH-backend-main/storage/*.key
+Gestion-RH-frontend-main/node_modules/
+Gestion-RH-frontend-main/build/
